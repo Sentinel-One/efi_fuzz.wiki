@@ -17,9 +17,9 @@ where:
   -e, --end address                     - Specify an end address for the emulation.
   -t, --timeout msec                    - Specify a new timeout value for the emulation, in ms.
   -o, --output format                   - Specify output format for debugging purposes. Valid values are: 'trace', 'disasm', 'debug' and 'off' (defaults to 'off').
-  -s, --sanitize what                   - Enables a particular sanitizer. Valid values are: 'memory' and 'smm' (see #Sanitizers for more information).
-  -t, --taint what                      - Keeps track of certain memory regions via Triton and taint propagation.  Valid values are: 'uninitialized' and 'smm' (see #Taint for more information).
-  -l, --load package                    - Load a Python package to further customize the emulation environment (see #Customization for more information).
+  -s, --sanitize what                   - Enables a particular sanitizer. Valid values are: 'memory' and 'smm' (see Sanitizers page for more information).
+  -t, --taint what                      - Keeps track of certain memory regions via Triton and taint propagation.  Valid values are: 'uninitialized' and 'smm' (see Taint page for more information).
+  -l, --load package                    - Load a Python package to further customize the emulation environment (see Customization page for more information).
   -v, --nvram file                      - Path to a pickled dictionary containing the NVRAM environment variables.
   -x, --extra-modules file1, ..., fileN - A list of extra modules to load into the emulated environment. 
 ```
